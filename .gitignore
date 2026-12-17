@@ -1,0 +1,35 @@
+# Java compilation artifacts
+*.class
+/build/
+/bin/
+/out/
+/target/
+
+# Keep the ready-to-run application JAR, but ignore other generated JARs
+*.jar
+!/MONACHUS.jar
+
+# Generated animation frames and local exports
+/frames/
+/captures/
+/saida/
+/exports/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# The project source, assets, previews and scripts should remain versioned.
